@@ -1,0 +1,38 @@
+
+{
+  "project": "KrishiVision AI",
+  "sources": [
+    {
+      "source_id": "INDIA_NIPHM_TOMATO",
+      "organization": "National Institute of Plant Health Management",
+      "title": "IPM Package for Tomato",
+      "url": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+      "region": "India",
+      "status": "reference"
+    },
+    {
+      "source_id": "INDIA_PPQS_TOMATO",
+      "organization": "Directorate of Plant Protection, Quarantine and Storage",
+      "title": "AESA Based IPM - Tomato",
+      "url": "https://ppqs.gov.in/sites/default/files/tomato.pdf",
+      "region": "India",
+      "status": "reference"
+    },
+    {
+      "source_id": "UC_IPM_TOMATO",
+      "organization": "University of California Agriculture and Natural Resources",
+      "title": "Tomato Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/",
+      "region": "United States",
+      "status": "reference"
+    },
+    {
+      "source_id": "USDA_CITRUS_HLB",
+      "organization": "USDA APHIS",
+      "title": "Citrus Greening and Asian Citrus Psyllid",
+      "url": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid",
+      "region": "United States",
+      "status": "reference"
+    }
+  ]
+}
