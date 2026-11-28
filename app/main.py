@@ -6,7 +6,7 @@ import numpy as np
 import tensorflow as tf
 from PIL import Image
 from fastapi import FastAPI, File, UploadFile, HTTPException
-
+from fastapi.middleware.cors import CORSMiddleware
 from knowledge_base.llm_engine import generate_advisory
 
 # Project paths
@@ -31,6 +31,13 @@ app = FastAPI(
     version="2.0"
 )
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.get("/")
 def home():
